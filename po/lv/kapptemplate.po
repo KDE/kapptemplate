@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kapptemplate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-05 00:59+0000\n"
-"PO-Revision-Date: 2025-04-02 19:09+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -35,19 +36,19 @@ msgstr "viesturs.zarins@mi.lu.lv, toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "@title:column"
 msgid "Templates Projects"
-msgstr "Projektu sagataves"
+msgstr "Projektu veidnes"
 
 #: src/application/ChoicePage.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Choose Template"
-msgstr "Izvēlieties sagatavju"
+msgstr "Izvēlieties veidni"
 
 #: src/application/ChoicePage.qml:26
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Install Template From File"
-msgstr "Instalēt sagatavi no datnes"
+msgstr "Instalēt veidni no datnes"
 
 #: src/application/ChoicePage.qml:33
 #, kde-format
@@ -59,7 +60,7 @@ msgstr "Arhīva datnes (*.tar.bz2 *.zip)"
 #, kde-format
 msgctxt "@title"
 msgid "No Template Selected"
-msgstr "Nav atlasītu sagatavju"
+msgstr "Nav atlasīta veidne"
 
 #: src/application/ChoicePage.qml:129 src/application/ConfigurePage.qml:85
 #: src/application/GeneratorPage.qml:67
@@ -84,7 +85,7 @@ msgstr "Konfigurēt"
 #, kde-format
 msgctxt "@title:group"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/application/ConfigurePage.qml:34
 #, kde-format
@@ -150,8 +151,8 @@ msgid ""
 "Could not copy template file to %1, because the file is already exists. The "
 "project has not been generated and all temporary files will be removed."
 msgstr ""
-"Neizdevās nokopēt veidnes datni uz „%1“, jo datne jau pastāv. Projekts nav "
-"ģenerēts un visas pagaidu datnes tiks noņemtas."
+"Neizdevās nokopēt veidnes datni uz „%1“, jo datne jau pastāv. Projekts "
+"netika ģenerēts un visas pagaidu datnes tiks noņemtas."
 
 #: src/application/generator.cpp:178
 #, kde-format
@@ -165,7 +166,7 @@ msgstr ""
 #: src/application/generator.cpp:186
 #, kde-format
 msgid "Could not copy template file to %1."
-msgstr "Neizdevās nokopēt sagataves datni uz „%1“."
+msgstr "Neizdevās nokopēt veidnes datni uz „%1“."
 
 #: src/application/generator.cpp:266
 #, kde-format
@@ -176,7 +177,7 @@ msgstr "Neizdevās ielādēt „%1“ veidnes arhīvu."
 #, kde-format
 msgid "Your project name is: <b>%1</b>, based on the <b>%2</b> template.<br />"
 msgstr ""
-"Jūsu projekta nosaukums ir: <b>%1</b>. Tam pamatā ir sagatave „%2“.<br />"
+"Jūsu projekta nosaukums ir: <b>%1</b>. Tam pamatā ir veidne „%2“.<br />"
 
 #: src/application/generator.cpp:356
 #, kde-format
@@ -194,8 +195,8 @@ msgid ""
 "You will find a README in your project folder <b>%1</b><br /> to help you "
 "get started with your project."
 msgstr ""
-"Projekta mapē <b> %1</b> atradīsiet README datni <br />, kas palīdzēs sākt "
-"projektu."
+"Projekta mapē <b>%1</b> atradīsiet README datni,<br /> kas palīdzēs sākt "
+"darbu ar projektu."
 
 #: src/application/GeneratorPage.qml:16
 #, kde-format
@@ -261,7 +262,7 @@ msgstr "KAppTemplate"
 #: src/application/main.cpp:44
 #, kde-format
 msgid "KAppTemplate is a KDE project template generator"
-msgstr "„KAppTemplate“ ir KDE projektu sagatavju ģenerators"
+msgstr "„KAppTemplate“ ir KDE projektu veidņu ģenerators"
 
 #: src/application/main.cpp:46
 #, kde-format
@@ -293,7 +294,7 @@ msgstr "%{APPNAME}"
 #: src/templates/C++/kde-frameworks6/src/main.cpp:34
 #, kde-format
 msgid "A Simple Application written with KDE Frameworks"
-msgstr "Vienkārša programma, kas rakstīta ar KDE satvariem"
+msgstr "Vienkārša programma, kas rakstīta ar KDE Frameworks"
 
 #: src/templates/C++/kde-frameworks6-simple/src/main.cpp:29
 #: src/templates/C++/kde-frameworks6/src/main.cpp:36
@@ -311,7 +312,7 @@ msgstr "%{AUTHOR}"
 #: src/templates/C++/kde-frameworks6/src/main.cpp:38
 #, kde-format
 msgid "Author"
-msgstr "Autors:"
+msgstr "Autors"
 
 #. i18n : internationalization
 #: src/templates/C++/kde-frameworks6/src/%{APPNAMELC}view.cpp:44
@@ -329,7 +330,7 @@ msgstr "Pārslēgt krāsas"
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #~ msgid "Project name:"
 #~ msgstr "Projekta nosaukums:"
