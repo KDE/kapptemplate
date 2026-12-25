@@ -84,6 +84,10 @@
   <summary xml:lang="sa">एप्लिकेशन कोड टेम्पलेट जनरेटर</summary>
   <summary xml:lang="sk">Generátor šablón aplikačného kódu</summary>
   <summary xml:lang="sl">Generator predlog kode</summary>
+  <summary xml:lang="sr">Генератор шаблона програмског кôда</summary>
+  <summary xml:lang="sr-Latn">Generator šablona programskog kôda</summary>
+  <summary xml:lang="sr-ijekavian">Генератор шаблона програмског кôда</summary>
+  <summary xml:lang="sr-ijekavianlatin">Generator šablona programskog kôda</summary>
   <summary xml:lang="sv">Generering av programkodsmallar</summary>
   <summary xml:lang="tr">Uygulama Kod Şablonu Oluşturucu</summary>
   <summary xml:lang="ug">پىروگرامما كود قېلىپى ھاسىللىغۇچ</summary>
@@ -346,6 +350,10 @@
       <li xml:lang="sa">विशेषतः KDE-विकासाय टेम्पलेट् (प्लाज्मा, QtQuick, KTextEditor, KRunner, Akonadi कृते प्लगिन्स्)</li>
       <li xml:lang="sk">Šablóny špeciálne pre vývoj KDE (pluginy pre Plasma, QtQuick, KTextEditor, KRunner, Akonadi)</li>
       <li xml:lang="sl">Predloge, posebej za razvoj KDE (vtičniki za Plasma, QtQuick, KTextEditor, KRunner, Akonadi)</li>
+      <li xml:lang="sr">шаблони посебно за КДЕ развој (прикључци за Плазму, КуТ‑квик, Кејт, К‑извођач, Аконади)</li>
+      <li xml:lang="sr-Latn">šabloni posebno za KDE razvoj (priključci za Plasmu, Qt Quick, Kate, K‑izvođač, Akonadi)</li>
+      <li xml:lang="sr-ijekavian">шаблони посебно за КДЕ развој (прикључци за Плазму, КуТ‑квик, Кејт, К‑извођач, Аконади)</li>
+      <li xml:lang="sr-ijekavianlatin">šabloni posebno za KDE razvoj (priključci za Plasmu, Qt Quick, Kate, K‑izvođač, Akonadi)</li>
       <li xml:lang="sv">Mallar särskilt för KDE-utveckling (insticksprogram för Plasma, QtQuick, Ktexteditor, Krunner, Akonadi)</li>
       <li xml:lang="tr">KDE geliştirmesi için şablonlar (Plasma, Calligra, KTextEditor, K Çalıştır, Akonadi için eklentiler)</li>
       <li xml:lang="uk">Особливі шаблони для розробників KDE (додатки до Плазми, QtQuick, KTextEditor, KRunner, Akonadi)</li>
@@ -386,8 +394,8 @@
       <li xml:lang="sl">Nove predloge lahko enostavno ustvarite s pomočjo vsebnikov in preprostega ukaza CMake</li>
       <li xml:lang="sr">лако стварање нових шаблона, преко местодржача и једноставне наредбе Ц‑мејка</li>
       <li xml:lang="sr-Latn">lako stvaranje novih šablona, preko mestodržača i jednostavne naredbe CMakea</li>
-      <li xml:lang="sr-ijekavian">лако стварање нових шаблона, преко местодржача и једноставне наредбе Ц‑мејка</li>
-      <li xml:lang="sr-ijekavianlatin">lako stvaranje novih šablona, preko mestodržača i jednostavne naredbe CMakea</li>
+      <li xml:lang="sr-ijekavian">лако стварање нових шаблона, преко мјестодржача и једноставне наредбе Ц‑мејка</li>
+      <li xml:lang="sr-ijekavianlatin">lako stvaranje novih šablona, preko mjestodržača i jednostavne naredbe CMakea</li>
       <li xml:lang="sv">Det är enkelt att skapa nya mallar genom att använda platsmarkörer och ett enkelt CMake-kommando</li>
       <li xml:lang="tr">Yer tutucular ve basit CMake komutları kullanarak yeni şablonlar oluşturmak çok kolaydır</li>
       <li xml:lang="uk">Простота створення нових шаблонів на основі заповнювачів та простої команди CMake.</li>
