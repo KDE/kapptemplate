@@ -1,13 +1,14 @@
 # Translation of kapptemplate.po into Serbian.
 # Slobodan Simic <slsimic@gmail.com>, 2009.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kapptemplate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-05 00:59+0000\n"
-"PO-Revision-Date: 2017-07-24 00:24+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
@@ -23,30 +24,27 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Slobodan Simić"
+msgstr "Slobodan Simić,Nemanja Hiršl"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "slsimic@gmail.com"
+msgstr "slsimic@gmail.com,nemhirsl@gmail.com"
 
 #: src/application/apptemplatesmodel.cpp:164
-#, fuzzy, kde-format
-#| msgid "Templates Projects"
+#, kde-format
 msgctxt "@title:column"
 msgid "Templates Projects"
-msgstr "Šablonski projekti"
+msgstr "šablonski projekti"
 
 #: src/application/ChoicePage.qml:16
-#, fuzzy, kde-format
-#| msgid "Get More Templates"
+#, kde-format
 msgctxt "@title"
 msgid "Choose Template"
-msgstr "Dobavi još šablona"
+msgstr "Izbor šablona"
 
 #: src/application/ChoicePage.qml:26
-#, fuzzy, kde-format
-#| msgid "Install Template From File"
+#, kde-format
 msgctxt "@action:intoolbar"
 msgid "Install Template From File"
 msgstr "Instaliraj šablon iz fajla"
@@ -55,89 +53,84 @@ msgstr "Instaliraj šablon iz fajla"
 #, kde-format
 msgctxt "file dialog name filter"
 msgid "Archive Files (*.tar.bz2 *.zip)"
-msgstr ""
+msgstr "arhivski fajlovi (*.tar.bz2 *.zip)"
 
 #: src/application/ChoicePage.qml:96
-#, fuzzy, kde-format
-#| msgid "Templates Projects"
+#, kde-format
 msgctxt "@title"
 msgid "No Template Selected"
-msgstr "Šablonski projekti"
+msgstr "Nije izabran nijedan šablon"
 
+# >! Remove from extraction if really not to translated.
 #: src/application/ChoicePage.qml:129 src/application/ConfigurePage.qml:85
 #: src/application/GeneratorPage.qml:67
 #, kde-format
 msgctxt "@action:button Go to the previous page"
 msgid "Previous"
-msgstr ""
+msgstr "Prethodno"
 
 #: src/application/ChoicePage.qml:138 src/application/IntroductionPage.qml:39
 #, kde-format
 msgctxt "@action:button Go to the next page"
 msgid "Next"
-msgstr ""
+msgstr "Sledeće"
 
 #: src/application/ConfigurePage.qml:15
 #, kde-format
 msgctxt "@title"
 msgid "Configure"
-msgstr ""
+msgstr "Podešavanje"
 
 #: src/application/ConfigurePage.qml:25
-#, fuzzy, kde-format
-#| msgid "Generate"
+#, kde-format
 msgctxt "@title:group"
 msgid "General"
-msgstr "Generiši"
+msgstr "Opšte"
 
 #: src/application/ConfigurePage.qml:34
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
-msgstr ""
+msgstr "Ime:"
 
 #: src/application/ConfigurePage.qml:44
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Location:"
-msgstr ""
+msgstr "Lokacija:"
 
 #: src/application/ConfigurePage.qml:45
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No folder selected"
-msgstr ""
+msgstr "Fascikla nije izabrana"
 
 #: src/application/ConfigurePage.qml:57
 #, kde-format
 msgctxt "@title:group"
 msgid "Metadata"
-msgstr ""
+msgstr "Metapodaci"
 
 #: src/application/ConfigurePage.qml:64
-#, fuzzy, kde-format
-#| msgid "&Version number:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Version:"
-msgstr "&Broj izdanja:"
+msgstr "Izdanje:"
 
 #: src/application/ConfigurePage.qml:70
-#, fuzzy, kde-format
-#| msgid "Author &name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Author name:"
-msgstr "Ime &autora:"
+msgstr "Ime autora:"
 
 #: src/application/ConfigurePage.qml:76
-#, fuzzy, kde-format
-#| msgid "A&uthor email:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Author email:"
-msgstr "&E‑pošta autora:"
+msgstr "E‑pošta autora:"
 
 #: src/application/ConfigurePage.qml:91
-#, fuzzy, kde-format
-#| msgid "Generate"
+#, kde-format
 msgctxt "@action:button Generate the application"
 msgid "Generate"
 msgstr "Generiši"
@@ -153,15 +146,12 @@ msgid "Path %1 could not be created."
 msgstr "Putanja %1 ne može da se napravi."
 
 #: src/application/generator.cpp:164
-#, fuzzy, kde-format
-#| msgid ""
-#| "Failed to integrate your project information into the file %1. The "
-#| "project has not been generated and all temporary files will be removed."
+#, kde-format
 msgid ""
 "Could not copy template file to %1, because the file is already exists. The "
 "project has not been generated and all temporary files will be removed."
 msgstr ""
-"Ne mogu da uklopim date podatke o projektu u fajl %1. Projekat nije "
+"Ne mogu da kopiram šablonski fajl u %1, jer fajl već postoji. Projekat nije "
 "generisan i svi privremeni fajlovi će biti uklonjeni."
 
 #: src/application/generator.cpp:178
@@ -179,16 +169,14 @@ msgid "Could not copy template file to %1."
 msgstr "Ne mogu da kopiram šablonski fajl u %1."
 
 #: src/application/generator.cpp:266
-#, fuzzy, kde-format
-#| msgid "Could not copy template file to %1."
+#, kde-format
 msgid "Could not load template archive for %1."
-msgstr "Ne mogu da kopiram šablonski fajl u %1."
+msgstr "Ne mogu da učitam arhivu šablona za %1."
 
 #: src/application/generator.cpp:355
-#, fuzzy, kde-format
-#| msgid "Your project name is: <b>%1</b>, based on the %2 template.<br />"
+#, kde-format
 msgid "Your project name is: <b>%1</b>, based on the <b>%2</b> template.<br />"
-msgstr "Ime projekta je: <b>%1</b>, na osnovu šablona %2.<br />"
+msgstr "Ime projekta je: <b>%1</b>, na osnovu šablona <b>%2</b>.<br />"
 
 #: src/application/generator.cpp:356
 #, kde-format
@@ -210,39 +198,32 @@ msgstr ""
 "koracima sa projektom."
 
 #: src/application/GeneratorPage.qml:16
-#, fuzzy, kde-format
-#| msgid "Project version"
+#, kde-format
 msgctxt "@title"
 msgid "Project Generation"
-msgstr "Izdanje projekta"
+msgstr "Generisanje projekta"
 
 #: src/application/GeneratorPage.qml:73
 #, kde-format
 msgctxt "@action:button Close the application"
 msgid "Close"
-msgstr ""
+msgstr "Zatvori"
 
 # >> @title:window
 #: src/application/IntroductionPage.qml:13
-#, fuzzy, kde-format
-#| msgid "Introduction"
+#, kde-format
 msgctxt "@title"
 msgid "Introduction"
 msgstr "Uvod"
 
 #: src/application/IntroductionPage.qml:19
-#, fuzzy, kde-format
-#| msgid ""
-#| "This wizard will help you generate a new project.\n"
-#| "You will be able to start developing your own software using Qt and KDE "
-#| "technologies from this template."
+#, kde-format
 msgid ""
 "This wizard will help you generate a new project to get started with Qt and "
 "KDE development."
 msgstr ""
-"Ovaj čarobnjak vas vodi kroz stvaranje novog projekta.\n"
-"Preko ovog šablona moći ćete da započnete razvoj sopstvenog softvera "
-"koristeći Qt i KDE tehnologije."
+"Ovaj čarobnjak će vam pomoći da generišete novi projekat za početak razvoja "
+"pomoću Qt‑a i KDE‑a."
 
 #. i18n: ectx: label, entry (appName), group (Project)
 #: src/application/kapptemplate.kcfg:11
@@ -308,137 +289,46 @@ msgstr "Ikonice prema Kiseoniku"
 #: src/templates/C++/kde-frameworks6/src/main.cpp:32
 #, kde-format
 msgid "%{APPNAME}"
-msgstr ""
+msgstr "%{APPNAME}"
 
 #: src/templates/C++/kde-frameworks6-simple/src/main.cpp:27
 #: src/templates/C++/kde-frameworks6/src/main.cpp:34
 #, kde-format
 msgid "A Simple Application written with KDE Frameworks"
-msgstr ""
+msgstr "Jednostavan program napisan nad Radnim okvirima KDE‑a"
 
 #: src/templates/C++/kde-frameworks6-simple/src/main.cpp:29
 #: src/templates/C++/kde-frameworks6/src/main.cpp:36
 #, kde-format
 msgid "Copyright %{CURRENT_YEAR}, %{AUTHOR} <%{EMAIL}>"
-msgstr ""
+msgstr "© %{CURRENT_YEAR}, %{AUTHOR} <%{EMAIL}>"
 
 #: src/templates/C++/kde-frameworks6-simple/src/main.cpp:31
 #: src/templates/C++/kde-frameworks6/src/main.cpp:38
 #, kde-format
 msgid "%{AUTHOR}"
-msgstr ""
+msgstr "%{AUTHOR}"
 
 #: src/templates/C++/kde-frameworks6-simple/src/main.cpp:31
 #: src/templates/C++/kde-frameworks6/src/main.cpp:38
-#, fuzzy, kde-format
-#| msgid "Author &name:"
+#, kde-format
 msgid "Author"
-msgstr "Ime &autora:"
+msgstr "Autor"
 
 #. i18n : internationalization
 #: src/templates/C++/kde-frameworks6/src/%{APPNAMELC}view.cpp:44
 #, kde-format
 msgid "This project is %1 days old"
-msgstr ""
+msgstr "Starost ovog projekta u danima: %1"
 
 #: src/templates/C++/kde-frameworks6/src/%{APPNAMELC}window.cpp:26
 #, kde-format
 msgctxt "@action"
 msgid "Switch Colors"
-msgstr ""
+msgstr "Promeni boje"
 
 #: src/templates/C++/kde-frameworks6/src/%{APPNAMELC}window.cpp:62
-#, fuzzy, kde-format
-#| msgid "Generate"
+#, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Generiši"
-
-#~ msgid "Project name:"
-#~ msgstr "Ime projekta:"
-
-# >> @title:window
-#~ msgid "Choose your project template"
-#~ msgstr "Izbor šablona za projekat"
-
-#~ msgid "No sample picture available."
-#~ msgstr "Uzorak slike nije dostupan."
-
-#~ msgid "Template description"
-#~ msgstr "Opis šablona"
-
-# >> @title:window
-#~ msgid "Generating your project"
-#~ msgstr "Stvaranje projekta"
-
-#~ msgid "Generation Progress\n"
-#~ msgstr "Napredak stvaranja\n"
-
-#~ msgid "Succeeded.\n"
-#~ msgstr "Uspeh.\n"
-
-#, fuzzy
-#~| msgid "Error"
-#~ msgctxt "@title:window"
-#~ msgid "Error"
-#~ msgstr "Greška"
-
-#, fuzzy
-#~| msgid "KDE and Qt Template Generator"
-#~ msgctxt "@title:window"
-#~ msgid "KDE and Qt Template Generator"
-#~ msgstr "Generator šablona za KDE i Qt"
-
-# >> @title:window
-#~ msgid "Set the project properties"
-#~ msgstr "Postavljanje svojstava projekta"
-
-#, fuzzy
-#~| msgid "Your project name is : %1"
-#~ msgid "Your project name is: %1"
-#~ msgstr "Ime projekta: %1"
-
-#~ msgid "Project's version number"
-#~ msgstr "Broj izdanja projekta"
-
-#~ msgid ""
-#~ "Set your project version number. A first project should start with "
-#~ "version 0.1."
-#~ msgstr ""
-#~ "Ovde unesite broj izdanja projekta. Prvi projekat treba da počne izdanjem "
-#~ "0.1."
-
-#~ msgid "0.0"
-#~ msgstr "0.0"
-
-#~ msgid "0.1"
-#~ msgstr "0.1"
-
-#~ msgid "In&stallation directory:"
-#~ msgstr "Fascikla &instalacije:"
-
-#~ msgid "The directory where you will build your project"
-#~ msgstr "Fascikla u kojoj ćete graditi projekat."
-
-#~ msgid ""
-#~ "Choose the directory where you will build your project. Your home /src is "
-#~ "a good default location."
-#~ msgstr ""
-#~ "Izaberite fasciklu u kojoj ćete graditi projekat. /src u vašoj domaćoj "
-#~ "fascikli je dobra podrazumevana lokacija."
-
-#~ msgid "Your first name and name"
-#~ msgstr "Vaše ime i prezime."
-
-#~ msgid "This will set the copyright to this name"
-#~ msgstr "Ovim postavljate nosioca autorskog prava."
-
-#~ msgid "Your email address"
-#~ msgstr "Vaša adresa e‑pošte."
-
-#~ msgid ""
-#~ "This email address will be next to your name in the copyright credit of "
-#~ "the project files."
-#~ msgstr ""
-#~ "Ova adresa e‑pošte stajaće pored vašeg imena, u navođenju autorskog prava "
-#~ "u fajlovima projekta."
+msgstr "Opšte"
