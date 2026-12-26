@@ -72,7 +72,7 @@
   <summary xml:lang="it">Generatore di modelli di applicazioni</summary>
   <summary xml:lang="ka">აპის კოდის შაბლონის გენერატორი</summary>
   <summary xml:lang="ko">앱 코드 템플릿 생성기</summary>
-  <summary xml:lang="lv">Programmu koda veidņu ģenerators</summary>
+  <summary xml:lang="lv">Lietotņu koda veidņu ģenerators</summary>
   <summary xml:lang="nl">Sjabloongenerator van App Code</summary>
   <summary xml:lang="nn">Malgenerator for programkode</summary>
   <summary xml:lang="pl">Twórca szablonów kodu aplikacji</summary>
@@ -118,7 +118,7 @@
     <p xml:lang="it">KAppTemplate è un'applicazione per iniziare velocemente lo sviluppo con modelli preesistenti che forniscono del codice di base che viene spesso ripetuto in una struttura appropriata.</p>
     <p xml:lang="ka">KAppTemplate აპლიკაციაა, რომელიც არსებული შაბლონების გამოყენებით, რომელიც კოდს და მის სწორ სტრუქტურას გაჩვენებთ, პროგრამირებას გასწავლით.</p>
     <p xml:lang="ko">KAppTemplate은 반복적으로 작성되는 코드와 구조를 기반으로 한 템플릿을 제공하여 앱 개발을 빠르게 시작하도록 도와 줍니다.</p>
-    <p xml:lang="lv">„KAppTemplate“ ir programma, kas palīdz ātri uzsākt izstrādi, izmantojot esošas veidnes ar bieži atkārtotu pamata kodu un pareizu struktūru.</p>
+    <p xml:lang="lv">„KAppTemplate“ ir lietotne, kas palīdz ātri uzsākt izstrādi, izmantojot esošas veidnes ar bieži atkārtotu pamata kodu un pareizu struktūru.</p>
     <p xml:lang="nl">KAppTemplate is een toepassing om ontwikkelen snel te laten starten met bestaande sjablonen die basis herhaald geschreven code en een juiste structuur leveren.</p>
     <p xml:lang="nn">KAppTemplate er eit program som hjelper deg å raskt komma i gang med utvikling, basert på malar med hyppig brukt kode og ein skikkeleg struktur.</p>
     <p xml:lang="pl">KAppTemplate jest programem do szybkiego rozpoczynania programowania przy użyciu istniejących szablonów, który zapewnia podstawowy, często pisany kod i właściwą strukturę.</p>
